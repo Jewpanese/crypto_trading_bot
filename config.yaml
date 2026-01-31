@@ -1,0 +1,13 @@
+exchange:
+  name: "coinbase"
+  sandbox: true
+  project_id: "84307eb2-924f-425d-8cfd-ad53a3f933f2"
+
+trading:
+  symbols: ["BTC-USD", "ETH-USD", "ADA-USD"]
+  max_positions: 3
+  min_trade_size: 10.0
+
+risk_management:
+  max_portfolio_risk: 0.10
+  risk_per_trade: 0.02
